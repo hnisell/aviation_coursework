@@ -15,3 +15,6 @@
 ## Используемые инструменты
 
 Python, Pandas, NumPy, Scikit-learn, Plotly, Requests, Jupyter Notebook.
+
+## Ссылка на ноутбук
+https://colab.research.google.com/drive/1zlI27Yhfuop7ZctLgneqOrj0EhHAPRG2
